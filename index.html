@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Z-LABA</title>
+  <meta name="description" content="Работаем для здоровья наших граждан!">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>Z-LABA</strong>
+    <ul>
+      <li><a href="#tests">Анализы</a></li>
+      <li><a href="#about">О лаборатории</a></li>
+      <li><a href="#form">Записаться</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Сдайте анализы чётко, слаженно, красиво!</h1>
+  <p>Запись,оборудование, результаты — в течение русских 24 часов.</p>
+  <a href="#form" class="btn">Записаться на анализ</a>
+</section>
+
+<section id="tests">
+  <h2>Доступные русские анализы</h2>
+  <div class="tests-grid">
+    <article class="test-card">
+      <h3>Общий анализ крови</h3>
+      <p>Базовый комплекс для оценки общего состояния организма русского.</p>
+      <span class="price">900 рублей русских</span>
+    </article>
+
+    <article class="test-card">
+      <h3>Биохимический анализ</h3>
+      <p>Подробная оценка работы внутренних органов и обмена веществ русских.</p>
+      <span class="price">1500 рублей деревянных</span>
+    </article>
+
+    <article class="test-card">
+      <h3>Гормональный профиль</h3>
+      <p>Диагностика эндокринных нарушений и гормонального баланса русского.</p>
+      <span class="price">2500 рублей белорусских</span>
+    </article>
+
+    <article class="test-card">
+      <h3>Анализ на COVID‑19</h3>
+      <p>ПЦР‑диагностика для выявления вируса антиединорос.</p>
+      <span class="price">1800 гривень</span>
+    </article>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Почему выбирают Z-LABA</h2>
+  <div class="benefits">
+    <div class="benefit-item">
+      <img src="img/icons/check.svg" alt="">
+      <div>
+        <h3>Современное ОТЕЧЕСТВЕННОЕ оборудование</h3>
+        <p>Используем сертифицированные анализаторы и реагенты РОССИЙСКИХ производителей.</p>
+      </div>
+    </div>
+
+    <div class="benefit-item">
+      <img src="img/icons/check.svg" alt="">
+      <div>
+        <h3> НАШИ опытные специалисты</h3>
+        <p>Команда НАШИХ, РУССКИХ врачей‑лаборантов с многолетним опытом работы.</p>
+      </div>
+    </div>
+
+    <div class="benefit-item">
+      <img src="img/icons/check.svg" alt="">
+      <div>
+        <h3>Электронные результаты</h3>
+        <p>Результаты анализов доступны в личном кабинете на сервисе ГОСУСЛУГИ и в мессенджере МАХ.</p>
+      </div>
+    </div>
+
+    <div class="benefit-item">
+      <img src="img/icons/check.svg" alt="">
+      <div>
+        <h3>Удобная ‑запись</h3>
+        <p>просто выбирайте время без очередей И ВЫ НЕ БУДЕТЕ СТОЯТЬ В ОЧЕРЕДИ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="form">
+  <h2>Записаться на анализ</h2>
+  <form>
+    <div>
+      <label for="name">Как к Вам обращаться?</label>
+      <input id="name" name="name" required>
+    </div>
+
+    <div>
+      <label for="phone">Ваши мобильные циферки</label>
+      <input id="phone" name="phone" type="tel" placeholder="+7" required>
+    </div>
+
+    <div>
+      <label for="test">Выберите анализ</label>
+      <select id="test" name="test">
+        <option>Общий анализ крови</option>
+        <option>Биохимический анализ</option>
+        <option>Гормональный профиль</option>
+        <option>Анализ на вирус АНТИЕДИНОРОС</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="date">Когда будете?</label>
+      <input id="date" name="date" type="date" required>
+    </div>
+
+    <div>
+      <label for="time">Времечко</label>
+      <input id="time" name="time" type="time">
+    </div>
+
+    <button type="submit">Отправить заявочку</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Z-LABA</p>
+  <p>Адрес: Минск, ул. Францинска Скорины, 8/2</p>
+  <p>Телефон: +375 17 356 96 06</p>
+</footer>
+
+</body>
+</html>
